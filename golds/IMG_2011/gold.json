@@ -1,0 +1,22 @@
+{
+  "schema": "veriproc.gold.v1",
+  "name": "IMG_2011",
+  "description": "First breadboard PCB: 8 parts, gold from IMG_2011.MOV at t=42 s (no hand).",
+  "source_video": "IMG_2011.MOV",
+  "frame": "gold.jpg",
+  "annotated": "gold_annotated.jpg",
+  "legacy": {
+    "frame": "data/processed/NO_HAND/IMG_2011_00042_t00042.00s.jpg",
+    "annotated": "data/processed/annotations/IMG_2011_00042_t00042.00s_annotated.jpg"
+  },
+  "steps": [
+    {"step": 1, "uid": "C01_usb_uart", "label": "hx711_module", "box": [258, 1062, 468, 1182], "hint": "hx711_module: the biggest board - green rectangle (about 34x21 mm) with a black 16-leg chip in the middle, a row of 6 pins at one short end and 4 at the other, two round holes", "title": "HX711 MODULE"},
+    {"step": 2, "uid": "C02_ic_dip8", "label": "logic_level_converter", "box": [267, 892, 347, 993], "title": "LOGIC LEVEL CONVERTER", "hint": "logic_level_converter: the smallest board - blue, almost square (about 16x13 mm), 4 tiny black transistors, a row of 6 pin holes on each long side", "qr": {"key": "835068", "text": "835068", "taught": "2026-12-04T16:55:40"}},
+    {"step": 3, "uid": "C03_imu_breakout", "label": "ads1220_module", "box": [300, 698, 438, 848], "hint": "ads1220_module: purple square board (about 22x22 mm) with a black chip in the centre and a row of 8 pin holes on each side", "title": "ADS1220 MODULE"},
+    {"step": 4, "uid": "C04_crystal_oscillator", "label": "lc_filter_module", "box": [302, 566, 426, 620], "hint": "lc_filter_module: small green rectangle (about 20x9 mm) with a grey square metal inductor marked 100 in the middle and gold pads at both ends, no pins", "title": "LC FILTER MODULE"},
+    {"step": 5, "uid": "C05_crystal_oscillator", "label": "lc_filter_module", "box": [302, 488, 426, 548], "hint": "lc_filter_module: small green rectangle (about 20x9 mm) with a grey square metal inductor marked 100 in the middle and gold pads at both ends, no pins", "title": "LC FILTER MODULE"},
+    {"step": 6, "uid": "C06_electrolytic_capacitor", "label": "capacitor_470uf_25v", "box": [241, 277, 326, 373], "hint": "capacitor_470uf_25v: big orange capacitor standing upright (about 10 mm wide), seen from above as an orange ring around a silver top", "qr": {"key": "835068", "text": "835068", "taught": "2026-12-04T16:14:16", "on": false}, "title": "CAPACITOR 470uF 25V"},
+    {"step": 7, "uid": "C07_electrolytic_capacitor", "label": "capacitor_470uf_25v", "box": [357, 307, 432, 385], "hint": "capacitor_470uf_25v: big orange capacitor standing upright (about 10 mm wide), seen from above as an orange ring around a silver top", "title": "CAPACITOR 470uF 25V", "qr": {"key": "28646", "text": "28646", "taught": "2026-12-04T16:55:47"}},
+    {"step": 8, "uid": "C08_header_pin", "label": "10_uf_25v_capacitor", "box": [520, 413, 558, 442], "hint": "10_uf_25v_capacitor: the smallest part - thin black capacitor standing upright (about 5 mm wide), seen from above as a small black ring around a silver top", "title": "CAPACITOR 10uF 25V"}
+  ]
+}

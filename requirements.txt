@@ -1,0 +1,6 @@
+imageio-ffmpeg
+numpy
+opencv-python
+pyyaml
+pytest
+ultralytics

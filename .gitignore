@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env
+
+# Data and model artifacts (keep folder placeholders)
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/README.md
+models/**
+!models/.gitkeep
+!models/README.md
+datasets/
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+*.safetensors
+
+# Media
+*.mp4
+*.avi
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# written by the coach on every run
+golds/*/gold_board_norm.json
+# machine state of a gold being made on the VMS (New image); the gold itself is committed
+golds/*/build.json
+golds/.recording/

@@ -1,0 +1,13 @@
+{
+  "schema": "veriproc.gold.v1",
+  "name": "qwe",
+  "description": "Made on the machine from video.mp4 (gold still at t=13.5 s).",
+  "source_video": "video.mp4",
+  "frame": "gold.jpg",
+  "annotated": "gold_annotated.jpg",
+  "steps": [
+    {"step": 1, "uid": "C01_usb_uart", "label": "usb_uart", "box": [307, 134, 488, 243], "hint": "usb_uart: wide green UART PCB"},
+    {"step": 2, "uid": "C02_imu_breakout", "label": "imu_breakout", "box": [336, 338, 467, 463], "hint": "imu_breakout: purple IMU module"},
+    {"step": 3, "uid": "C03_ic_dip8", "label": "ic_dip8", "box": [347, 599, 441, 675], "hint": "ic_dip8: small black 8-pin logic-level converter in a DIP package (not the SOIC chip on the green UART board). Use label ic_dip8"}
+  ]
+}
